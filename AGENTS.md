@@ -2,6 +2,14 @@
 
 lmgit is a Go lmcode host that exposes Git (typed repositories, commits, branches, status) to LMScript. It drives the `git` binary over argv with prompts, color and pagers disabled; no Git code is linked. Upstream git is referenced only through `git.lock`.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmgit
+depends_on: lmctl-ai/lmcode-go
+supersedes: lmctl-ai/lmgitcli
+```
+
 ## Start here
 
 Read `durable-memory/index.md` first, then only the chapters relevant to your task.
